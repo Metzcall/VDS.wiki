@@ -8,7 +8,7 @@ Para el capítulo de experiencias:
 Para procedimientos:
 [PROCEDIMIENTOS](https://github.com/Metzcall/VDS/wiki/Procedimientos)
 
-Otro objetivo es dividir y taguear cada uno de los artículos, para que podamos buscar por palabras clave y evitar duplicados. 
+Por ahora es un volcado directo, pero el objetivo es dividir y taguear cada uno de los artículos, para que podamos buscar por palabras clave y evitar duplicados. 
 
 Si alguien quiere colaborar, no tengo problemas en hacerle contributor y cualquier feedback es bienvenido, ya sea bueno o malo...
 
