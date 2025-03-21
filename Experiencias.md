@@ -33,3 +33,4 @@
 -	Política de registro https://www.fortinet.com/corporate/about-us/legal/service-contract-activation-grace-period-policy
 -	Problemas sonda Certificados en 7.2.11 – 7.4.5 https://community.fortinet.com/t5/FortiGate/Troubleshooting-Tip-How-to-fix-SSL-connection-is-blocked-due-to/ta-p/362052 set cert-probe-failure allow
 -	Fasttracks! https://training.fortinet.com/local/staticpage/view.php?page=fast-track-workshop-abstracts
+-	FNWP (Virtual Patching Local-in policies) https://docs.fortinet.com/document/fortigate/7.6.1/administration-guide/393161/virtual-patching-on-the-local-in-management-interface
