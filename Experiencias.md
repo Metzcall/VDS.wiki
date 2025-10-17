@@ -1,3 +1,6 @@
+•	Chequeo de LDAP + borrado de usuarios (en construcción)  https://github.com/Metzcall/VDS/blob/main/LDAPDelete
+•	Auditoría de políticas/objetos/conectividad https://github.com/XoTourLiff/Forti-audit Primero pasar por el Security Rating! (Security Fabric – Security Rating)
+
 •	FortiClient 7.4.4 sin Cliente Gratuito https://docs.fortinet.com/document/forticlient/7.4.4/windows-release-notes/683433/special-notices
 •	Gratis! Forticonverter de FGT a FGT https://docs.fortinet.com/document/forticonverter-service/25.1.0/online-help/724941/get-free-license-for-fortigate-conversion
 •	FortiGate 7.4.8 GA altamente recomendable. Relevante cantidad de bugs resueltos.
