@@ -1,4 +1,7 @@
-•	Chequeo de LDAP + borrado de usuarios (en construcción)  https://github.com/Metzcall/VDS/blob/main/LDAPDelete
+•	ZTNA con Radius no soporta MFA – Final del doc [https://community.fortinet.com/t5/FortiGate/Technical-Tip-How-to-configure-ZTNA-Session-Based-Authe…](https://community.fortinet.com/t5/FortiGate/Technical-Tip-How-to-configure-ZTNA-Session-Based-Authentication/ta-p/226318#:~:text=diagnose%20debug%20reset,use%20FortiToken%20hosted%20in%20FortiAuthenticator.) Alternativa https://docs.fortinet.com/document/fortigate/7.6.4/administration-guide/259754/ztna-application-gateway-with-saml-and-mfa-using-fortiauthenticator-example
+•	FortiADC AAG - https://docs.fortinet.com/document/fortiadc/8.0.0/administration-guide/623619/agentless-application-gateway-aag•	
+
+Chequeo de LDAP + borrado de usuarios (en construcción)  https://github.com/Metzcall/VDS/blob/main/LDAPDelete
 •	Auditoría de políticas/objetos/conectividad https://github.com/XoTourLiff/Forti-audit Primero pasar por el Security Rating! (Security Fabric – Security Rating)
 
 •	FortiClient 7.4.4 sin Cliente Gratuito https://docs.fortinet.com/document/forticlient/7.4.4/windows-release-notes/683433/special-notices
