@@ -1,4 +1,11 @@
-•	ZTNA con Radius no soporta MFA – Final del doc [https://community.fortinet.com/t5/FortiGate/Technical-Tip-How-to-configure-ZTNA-Session-Based-Authe…](https://community.fortinet.com/t5/FortiGate/Technical-Tip-How-to-configure-ZTNA-Session-Based-Authentication/ta-p/226318#:~:text=diagnose%20debug%20reset,use%20FortiToken%20hosted%20in%20FortiAuthenticator.) Alternativa https://docs.fortinet.com/document/fortigate/7.6.4/administration-guide/259754/ztna-application-gateway-with-saml-and-mfa-using-fortiauthenticator-example
+-	Check por defecto de SDWAN a AWS denegado (https://support.fortinet.com/support/#/bulletin):
+-	NuevoUltimoDefinitivoFinalRevision1linkNSE_Certifications.doc https://www.fortinet.com/nse-training-update https://helpdesk.training.fortinet.com/support/solutions/folders/73000574147/page/1
+
+-	FNDN enroll beta  8.0
+•	ADJUNTO 10/10 – Guía completa de Traffic-Shaping
+•	7.0 Fin de soporte en septiembre - https://community.fortinet.com/t5/FortiGate/Technical-Tip-Recommended-Release-for-FortiOS/ta-p/227178 Nueva versión inminente
+•
+	ZTNA con Radius no soporta MFA – Final del doc [https://community.fortinet.com/t5/FortiGate/Technical-Tip-How-to-configure-ZTNA-Session-Based-Authe…](https://community.fortinet.com/t5/FortiGate/Technical-Tip-How-to-configure-ZTNA-Session-Based-Authentication/ta-p/226318#:~:text=diagnose%20debug%20reset,use%20FortiToken%20hosted%20in%20FortiAuthenticator.) Alternativa https://docs.fortinet.com/document/fortigate/7.6.4/administration-guide/259754/ztna-application-gateway-with-saml-and-mfa-using-fortiauthenticator-example
 •	FortiADC AAG - https://docs.fortinet.com/document/fortiadc/8.0.0/administration-guide/623619/agentless-application-gateway-aag•	
 
 Chequeo de LDAP + borrado de usuarios (en construcción)  https://github.com/Metzcall/VDS/blob/main/LDAPDelete
