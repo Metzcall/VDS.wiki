@@ -1,4 +1,9 @@
--	Check por defecto de SDWAN a AWS denegado (https://support.fortinet.com/support/#/bulletin):
+-	Fortinet Video HUB https://video.fortinet.com/
+-	IAM subaccount migration https://docs.fortinet.com/document/forticloud/25.3.a/identity-access-management-iam/849238/migratin%E2%80%A6
+-	SpeedTest FortiSASE https://speed.fortisase.com/
+-	FortiConverter admite CiscoMeraki https://docs.fortinet.com/document/forticonverter-service/25.1.0/online-help/51363/cisco-meraki
+-	
+Check por defecto de SDWAN a AWS denegado (https://support.fortinet.com/support/#/bulletin):
 -	NuevoUltimoDefinitivoFinalRevision1linkNSE_Certifications.doc https://www.fortinet.com/nse-training-update https://helpdesk.training.fortinet.com/support/solutions/folders/73000574147/page/1
 
 -	FNDN enroll beta  8.0
